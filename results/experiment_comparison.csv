@@ -1,0 +1,10 @@
+metric,value
+n_points,1001
+dirac_peak_resistance_ohm,462.6390
+min_resistance_ohm,7.2644
+dirac_center_offset,0.0000
+fit_R_bg_ohm,5.3692
+fit_n0_puddle,0.0250
+rmse_puddle_all_ohm,9.3919
+rmse_ideal_far_ohm,5.4987
+rmse_puddle_far_ohm,5.4851
