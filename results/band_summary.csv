@@ -1,0 +1,5 @@
+model,hopping_t_eV,parameter,min_band_gap_eV
+pristine_graphene,2.70,delta=0.0,0.000000
+gapped_graphene,2.70,delta=0.5,1.000000
+1d_uniform_chain,1.00,t1=t2=1.0,0.000000
+1d_dimerized_chain,1.00,t1=1.0 t2=1.6,1.200000
